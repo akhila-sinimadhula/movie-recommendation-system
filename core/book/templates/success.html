@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container mt-5">
+    <h2>Uploaded Movies</h2>
+    <ul>
+        {% for movie in movies %}
+        <li>
+            <strong>{{ movie.movie_name }}</strong><br>
+            <strong>success</strong><br>
+
+            {% if movie.movie_image %}
+                <img src="{{ movie.movie_image.url }}" width="150">
+            {% else %}
+                No image uploaded
+            {% endif %}
+        </li>
+        {% endfor %}
+    </ul>
+</div>
+{% endblock %}

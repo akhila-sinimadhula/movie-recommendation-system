@@ -1,23 +1,119 @@
-{% extends "base.html" %}
+{% extends 'base.html' %}
+
 {% block content %}
 <div class="container mt-4">
-    <h2 class="mb-4">Available Movies</h2>
-    <div class="row">
+
+    <!-- 🌐 Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark rounded shadow mb-4">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="{% url 'home' %}">🎬 MovieZone</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.resolver_match.url_name == 'home' %}active{% endif %}" 
+                           href="{% url 'home' %}">🏠 Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'about' %}">ℹ️ About</a>
+                    </li>
+                </ul>
+                <!-- 🔎 Search bar -->
+                <form class="d-flex" method="get" action="{% url 'home' %}">
+                    <input class="form-control me-2" type="search" name="q" placeholder="Search movie by name">
+                    <button type="submit"
+                        style="background:linear-gradient(90deg,#ffb347,#ffcc33);
+                            color:#000; border:none; border-radius:8px;
+                            padding:6px 16px; font-weight:600; cursor:pointer;">
+                🔍 Search
+                </button>
+
+                </form>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- 😀 Mood Selector -->
+    <div class="mb-4">
+        <div class="d-flex flex-wrap align-items-center gap-2">
+             <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+        <span class="me-2 fw-semibold text-light">🎭 Recommend by mood:</span>
+
+        <a href="{% url 'mood_recommend' 'happy' %}" class="btn btn-sm btn-outline-warning">😀 Happy</a>
+        <a href="{% url 'mood_recommend' 'sad' %}" class="btn btn-sm btn-outline-warning">😢 Sad</a>
+        <a href="{% url 'mood_recommend' 'thrill' %}" class="btn btn-sm btn-outline-warning">😱 Thrill</a>
+        <a href="{% url 'mood_recommend' 'chill' %}" class="btn btn-sm btn-outline-warning">😌 Chill</a>
+        <a href="{% url 'mood_recommend' 'thinking' %}" class="btn btn-sm btn-outline-warning">🤯 Thinking</a>
+        <a href="{% url 'mood_recommend' 'romantic' %}" class="btn btn-sm btn-outline-warning">❤️ Romantic</a>
+        <a href="{% url 'mood_recommend' 'love' %}" class="btn btn-sm btn-outline-warning">💖 Love</a>
+        <a href="{% url 'mood_recommend' 'biographical' %}" class="btn btn-sm btn-outline-warning">📜 Biographical</a>
+        <a href="{% url 'home' %}" class="btn btn-sm btn-outline-light">🔄 Show All</a>
+    </div>
+
+        {% if selected_mood %}
+            <div class="mt-2">
+                <h4 class="text-warning">
+                    Recommendations for mood: <em>{{ selected_mood|capfirst }}</em>
+                </h4>
+            </div>
+        {% endif %}
+    </div>
+
+    <!-- 🎥 Movies Grid -->
+    <div class="row g-4">
         {% for movie in movies %}
-            <div class="col-md-4 mb-4">
-                <div class="card shadow-sm">
-                    {% if movie.movie_image %}
-                        <img src="{{ movie.movie_image }}" class="card-img-top" alt="{{ movie.movie_name }}">
+            <div class="col-md-3">
+                <div class="card bg-dark text-light shadow-lg position-relative h-100" style="border-radius: 15px;">
+                    
+                    <!-- Mood Badge -->
+                    {% if selected_mood %}
+                        <span class="badge bg-warning text-dark position-absolute" style="top:10px; right:10px;">
+                            {{ selected_mood|capfirst }}
+                        </span>
                     {% endif %}
+
+                    <!-- Movie Image -->
+                    {% if movie.movie_image %}
+                        <img src="{{ movie.movie_image.url }}" class="card-img-top rounded-top" 
+                             alt="{{ movie.movie_name }}" 
+                             style="height: 300px; object-fit: cover;">
+                    {% else %}
+                        <img src="https://via.placeholder.com/300x400?text=No+Image" class="card-img-top rounded-top" 
+                             alt="No image" style="height: 300px; object-fit: cover;">
+                    {% endif %}
+
                     <div class="card-body">
-                        <h5 class="card-title">{{ movie.movie_name }}</h5>
-                        <p class="card-text">{{ movie.movie_description }}</p>
-                        <p class="fw-bold">₹{{ movie.price }}</p>
+                        <h5 class="card-title text-warning">{{ movie.movie_name }}</h5>
+
+                        {% if movie.genre %}
+                            <p class="card-text"><strong>Genre:</strong> {{ movie.genre }}</p>
+                        {% endif %}
+
+                        <p class="card-text">
+                            <strong>Price:</strong> <span class="text-success">${{ movie.price }}</span>
+                        </p>
+
+                        <p class="card-text">
+                            <strong>Rating:</strong>
+                            {% for _ in full_stars %} ⭐ {% endfor %}
+                            {% if half_star %} ⭐½ {% endif %}
+                            {% for _ in empty_stars %} ☆ {% endfor %}
+                            <span class="fw-bold">({{ movie.rating }}/5)</span>
+                        </p>
+
+                        <a href="{% url 'movie_detail' movie.id %}" class="btn btn-outline-light w-100 mt-2">
+                            View Details
+                        </a>
                     </div>
                 </div>
             </div>
         {% empty %}
-            <p>No movies available at the moment.</p>
+            <div class="col-12 text-center">
+                <p class="text-muted">No movies found for this selection.</p>
+            </div>
         {% endfor %}
     </div>
 </div>

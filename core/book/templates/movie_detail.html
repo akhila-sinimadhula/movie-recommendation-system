@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="card bg-dark text-light shadow-lg" style="border-radius: 15px;">
+        <div class="row g-0 p-3">
+            <!-- Movie Image (Left) -->
+            <div class="col-md-4 text-center">
+                {% if movie.movie_image %}
+                    <img src="{{ movie.movie_image.url }}" 
+                         class="img-fluid rounded" 
+                         alt="{{ movie.movie_name }}"
+                         style="max-height: 300px; object-fit: cover;">
+                {% else %}
+                    <img src="https://via.placeholder.com/300x400?text=No+Image" 
+                         class="img-fluid rounded" 
+                         alt="No image"
+                         style="max-height: 300px; object-fit: cover;">
+                {% endif %}
+            </div>
+
+            <!-- Movie Details (Right) -->
+            <div class="col-md-8 d-flex flex-column justify-content-center ps-4">
+                <h2 class="fw-bold mb-3" style="color:#FFD700;">{{ movie.movie_name }}</h2>
+
+                {% if movie.director %}
+                    <p><strong>Director:</strong> <span class="text-info">{{ movie.director }}</span></p>
+                {% endif %}
+
+                {% if movie.genre %}
+                    <p><strong>Genre:</strong> <span class="text-warning">{{ movie.genre }}</span></p>
+                {% endif %}
+
+                <p>{{ movie.movie_description }}</p>
+
+                <p><strong>Price:</strong> <span class="text-success">${{ movie.price }}</span></p>
+
+                <!-- Rating -->
+                <p><strong>Rating:</strong>
+                    {% for _ in full_stars %} ⭐ {% endfor %}
+                    {% if half_star %} ⭐½ {% endif %}
+                    {% for _ in empty_stars %} ☆ {% endfor %}
+                    <span class="fw-bold">({{ movie.rating }}/5)</span>
+                </p>
+
+                {% if movie.release_date %}
+                    <p><strong>Release Date:</strong> {{ movie.release_date|date:"F d, Y" }}</p>
+                {% endif %}
+
+                {% if movie.duration %}
+                    <p><strong>Duration:</strong> {{ movie.duration }} minutes</p>
+                {% endif %}
+
+                {% if movie.trailer_link %}
+                    <p><strong>Trailer:</strong></p>
+                    <a href="{{ movie.trailer_link }}" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    class="btn btn-outline-warning">
+                    🎥 Watch Trailer
+                    </a>
+                {% else %}
+                    <p class="text-muted"><em>No trailer available.</em></p>
+                {% endif %}
+
+                <!-- Back button -->
+                <a href="{% url 'home' %}" class="btn btn-outline-light mt-3 align-self-start">⬅ Back to Movies</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

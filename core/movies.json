@@ -1,0 +1,500 @@
+[
+  {
+    "model": "book.movie",
+    "pk": 1,
+    "fields": {
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "description": "A thief enters dreams to steal secrets and perform inception.",
+      "poster": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
+      "rating": 8.8,
+      "trailer_link": "https://www.youtube.com/watch?v=YoHD9XEInc0",
+      "download_link":"http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+  {
+    "model": "book.movie",
+    "pk": 2,
+    "fields": {
+      "title": "Interstellar",
+      "genre": "Sci-Fi",
+      "description": "A group of explorers travel through a wormhole to save humanity.",
+      "poster": "https://image.tmdb.org/t/p/w500/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg",
+      "rating": 8.6,
+      "trailer_link": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+  {
+    "model": "book.movie",
+    "pk": 3,
+    "fields": {
+      "title": "The Dark Knight",
+      "genre": "Action",
+      "description": "Batman faces the Joker in an intense battle for Gotham.",
+      "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "rating": 9.0,
+      "trailer_link": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+  {
+    "model": "book.movie",
+    "pk": 4,
+    "fields": {
+      "title": "Avatar",
+      "genre": "Adventure",
+      "description": "A paralysed Marine becomes part of the Na’vi tribe.",
+      "poster": "https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg",
+      "rating": 7.8,
+      "trailer_link": "https://www.youtube.com/watch?v=5PSNL1qE6VY",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+  {
+    "model": "book.movie",
+    "pk": 5,
+    "fields": {
+      "title": "Avengers: Endgame",
+      "genre": "Action",
+      "description": "The Avengers attempt to reverse Thanos' snap.",
+      "poster": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+      "rating": 8.4,
+      "trailer_link": "https://www.youtube.com/watch?v=TcMBFSGVi1c",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+  {
+    "model": "book.movie",
+    "pk": 6,
+    "fields": {
+      "title": "Titanic",
+      "genre": "Romance",
+      "description": "A romance blossoms aboard the doomed Titanic.",
+      "poster": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+      "rating": 8.0,
+      "trailer_link": "https://www.youtube.com/watch?v=2e-eXJ6HgkQ",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+  {
+    "model": "book.movie",
+    "pk": 7,
+    "fields": {
+      "title": "Joker",
+      "genre": "Drama",
+      "description": "A failed comedian slowly descends into madness.",
+      "poster": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+      "rating": 8.4,
+      "trailer_link": "https://www.youtube.com/watch?v=zAGVQLHvwOY",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+  {
+    "model": "book.movie",
+    "pk": 8,
+    "fields": {
+      "title": "The Matrix",
+      "genre": "Sci-Fi",
+      "description": "A hacker discovers the truth about his reality.",
+      "poster": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
+      "rating": 8.7,
+      "trailer_link": "https://www.youtube.com/watch?v=vKQi3bBA1y8",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+  {
+    "model": "book.movie",
+    "pk": 9,
+    "fields": {
+      "title": "Spider-Man: No Way Home",
+      "genre": "Action",
+      "description": "Spider-Man faces villains from across the multiverse.",
+      "poster": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+      "rating": 8.3,
+      "trailer_link": "https://www.youtube.com/watch?v=JfVOs4VSpmA",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+  {
+    "model": "book.movie",
+    "pk": 10,
+    "fields": {
+      "title": "Iron Man",
+      "genre": "Action",
+      "description": "Tony Stark builds a powerful suit to become Iron Man.",
+      "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+      "rating": 7.9,
+      "trailer_link": "https://www.youtube.com/watch?v=8ugaeA-nMTc",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 11,
+    "fields": {
+      "title": "Gladiator",
+      "genre": "Action",
+      "description": "A Roman general seeks revenge after being betrayed.",
+      "poster": "https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg",
+      "rating": 8.5,
+      "trailer_link": "https://www.youtube.com/watch?v=owK1qxDselE",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+  {
+    "model": "book.movie",
+    "pk": 12,
+    "fields": {
+      "title": "The Shawshank Redemption",
+      "genre": "Drama",
+      "description": "Two imprisoned men bond over years of friendship.",
+      "poster": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg",
+      "rating": 9.3,
+      "trailer_link": "https://www.youtube.com/watch?v=PLl99DlL6b4",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+  {
+    "model": "book.movie",
+    "pk": 13,
+    "fields": {
+      "title": "The Godfather",
+      "genre": "Crime",
+      "description": "The aging patriarch of a crime family transfers control to his son.",
+      "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+      "rating": 9.2,
+      "trailer_link": "https://www.youtube.com/watch?v=sY1S34973zA",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+
+    }
+  },
+  {
+    "model": "book.movie",
+    "pk": 14,
+    "fields": {
+      "title": "Forrest Gump",
+      "genre": "Drama",
+      "description": "The story of a man with a kind heart who witnesses major events.",
+      "poster": "https://image.tmdb.org/t/p/w500/saHP97rTPS5eLmrLQEcANmKrsFl.jpg",
+      "rating": 8.8,
+      "trailer_link": "https://www.youtube.com/watch?v=bLvqoHBptjg",
+      "download_link":"http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+  {
+    "model": "book.movie",
+    "pk": 15,
+    "fields": {
+      "title": "The Lion King",
+      "genre": "Animation",
+      "description": "A young lion prince flees and returns to reclaim his kingdom.",
+      "poster": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+      "rating": 8.5,
+      "trailer_link": "https://www.youtube.com/watch?v=lFzVJEksoDY",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 16,
+    "fields": {
+      "title": "Black Panther",
+      "genre": "Action",
+      "description": "T'Challa becomes king and protects Wakanda.",
+      "poster": "https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+      "rating": 7.3,
+      "trailer_link": "https://www.youtube.com/watch?v=xjDjIWPwcPU",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 17,
+    "fields": {
+      "title": "Doctor Strange",
+      "genre": "Fantasy",
+      "description": "A surgeon learns mystic arts after a devastating accident.",
+      "poster": "https://image.tmdb.org/t/p/original/uGBVj3bEbCoZbDjjl9wTxcygko1.jpg",
+      "rating": 7.5,
+      "trailer_link": "https://www.youtube.com/watch?v=Lt-U_t2pUHI",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 18,
+    "fields": {
+      "title": "John Wick",
+      "genre": "Action",
+      "description": "A legendary assassin returns for vengeance.",
+      "poster": "https://image.tmdb.org/t/p/w500/fZPSd91yGE9fCcCe6OoQr6E3Bev.jpg",
+      "rating": 7.4,
+      "trailer_link": "https://www.youtube.com/watch?v=2AUmvWm5ZDQ",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 19,
+    "fields": {
+      "title": "Deadpool",
+      "genre": "Comedy",
+      "description": "A mercenary becomes an anti-hero after an experiment.",
+      "poster": "https://image.tmdb.org/t/p/w500/fSRb7vyIP8rQpL0I47P3qUsEKX3.jpg",
+      "rating": 8.0,
+      "trailer_link": "https://www.youtube.com/watch?v=FyKWUTwSYAs",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 20,
+    "fields": {
+      "title": "Captain Marvel",
+      "genre": "Action",
+      "description": "Carol Danvers becomes one of the universe's most powerful heroes.",
+      "poster": "https://image.tmdb.org/t/p/w500/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
+      "rating": 6.9,
+      "trailer_link": "https://www.youtube.com/watch?v=Z1BCujX3pw8",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 21,
+    "fields": {
+      "title": "The Avengers",
+      "genre": "Action",
+      "description": "Earth's mightiest heroes unite to fight Loki.",
+      "poster": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+      "rating": 8.0,
+      "trailer_link": "https://www.youtube.com/watch?v=eOrNdBpGMv8",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  
+
+  {
+    "model": "book.movie",
+    "pk": 23,
+    "fields": {
+      "title": "Thor",
+      "genre": "Fantasy",
+      "description": "The god of thunder is exiled to Earth.",
+      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+      "rating": 7.0,
+      "trailer_link": "https://www.youtube.com/watch?v=JOddp-nlNvQ",
+      "download_link":"http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 24,
+    "fields": {
+      "title": "Aquaman",
+      "genre": "Fantasy",
+      "description": "Arthur Curry discovers his destiny as ruler of Atlantis.",
+      "poster": "https://image.tmdb.org/t/p/w500/5Kg76ldv7VxeX9YlcQXiowHgdX6.jpg",
+      "rating": 6.9,
+      "trailer_link": "https://www.youtube.com/watch?v=WDkg3h8PCVU",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 25,
+    "fields": {
+      "title": "Man of Steel",
+      "genre": "Action",
+      "description": "Superman rises to protect Earth.",
+      "poster": "https://image.tmdb.org/t/p/w500/7rIPjn5TUK04O25ZkMyHrGNPgLx.jpg",
+      "rating": 7.1,
+      "trailer_link": "https://www.youtube.com/watch?v=T6DJcgm3wNY",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 26,
+    "fields": {
+      "title": "Shazam!",
+      "genre": "Comedy",
+      "description": "A boy transforms into an adult superhero.",
+      "poster": "https://image.tmdb.org/t/p/w500/xnopI5Xtky18MPhK40cZAGAOVeV.jpg",
+      "rating": 7.0,
+      "trailer_link": "https://www.youtube.com/watch?v=go6GEIrcvFY",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 27,
+    "fields": {
+      "title": "Harry Potter and the Philosopher's Stone",
+      "genre": "Fantasy",
+      "description": "A young wizard discovers his magical heritage.",
+      "poster": "https://image.tmdb.org/t/p/w500/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
+      "rating": 7.6,
+      "trailer_link": "https://www.youtube.com/watch?v=VyHV0BRtdxo",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 28,
+    "fields": {
+      "title": "Harry Potter and the Chamber of Secrets",
+      "genre": "Fantasy",
+      "description": "A dark force threatens Hogwarts.",
+      "poster": "https://image.tmdb.org/t/p/w500/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg",
+      "rating": 7.4,
+      "trailer_link": "https://www.youtube.com/watch?v=1bq0qff4iF8",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 29,
+    "fields": {
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "genre": "Fantasy",
+      "description": "A dangerous prisoner escapes and threatens Hogwarts.",
+      "poster": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
+      "rating": 7.9,
+      "trailer_link": "https://www.youtube.com/watch?v=lAxgztbYDbs",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 30,
+    "fields": {
+      "title": "The Conjuring",
+      "genre": "Horror",
+      "description": "Paranormal investigators help a family in danger.",
+      "poster": "https://image.tmdb.org/t/p/w500/wVYREutTvI2tmxr6ujrHT704wGF.jpg",
+      "rating": 7.5,
+      "trailer_link": "https://www.youtube.com/watch?v=ejMMn0t58Lc",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  
+
+  {
+    "model": "book.movie",
+    "pk": 32,
+    "fields": {
+      "title": "It",
+      "genre": "Horror",
+      "description": "A group of kids face a terrifying clown.",
+      "poster": "https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg",
+      "rating": 7.3,
+      "trailer_link": "https://www.youtube.com/watch?v=FnCdOQsX5kc",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 33,
+    "fields": {
+      "title": "The Nun",
+      "genre": "Horror",
+      "description": "A priest and a novice investigate a demon nun.",
+      "poster": "https://image.tmdb.org/t/p/w500/sFC1ElvoKGdHJIWRpNB3xWJ9lJA.jpg",
+      "rating": 5.5,
+      "trailer_link": "https://www.youtube.com/watch?v=pzD9zGcUNrw",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+ 
+  {
+    "model": "book.movie",
+    "pk": 35,
+    "fields": {
+      "title": "Cars",
+      "genre": "Animation",
+      "description": "Lightning McQueen discovers friendship on Route 66.",
+      "poster": "https://image.tmdb.org/t/p/w500/qa6HCwP4Z15l3hpsASz3auugEW6.jpg",
+      "rating": 7.0,
+      "trailer_link": "https://www.youtube.com/watch?v=SbXIj2T-_uk",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 36,
+    "fields": {
+      "title": "Frozen",
+      "genre": "Animation",
+      "description": "A princess with ice powers must save her kingdom.",
+      "poster": "https://image.tmdb.org/t/p/original/pjeMs3yqRmFL3giJy4PMXWZTTPa.jpg",
+      "rating": 7.4,
+      "trailer_link": "https://www.youtube.com/watch?v=TbQm5doF_Uc",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 37,
+    "fields": {
+      "title": "Coco",
+      "genre": "Animation",
+      "description": "A boy journeys to the Land of the Dead.",
+      "poster": "https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg",
+      "rating": 8.4,
+      "trailer_link": "https://www.youtube.com/watch?v=Ga6RYejo6Hk",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 38,
+    "fields": {
+      "title": "Inside Out",
+      "genre": "Animation",
+      "description": "A young girl's emotions try to guide her.",
+      "poster": "https://image.tmdb.org/t/p/w500/lRHE0vzf3oYJrhbsHXjIkF4Tl5A.jpg",
+      "rating": 8.2,
+      "trailer_link": "https://www.youtube.com/watch?v=yRUAzGQ3nSY",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  },
+
+  {
+    "model": "book.movie",
+    "pk": 39,
+    "fields": {
+      "title": "Toy Story",
+      "genre": "Animation",
+      "description": "Toys come to life when humans aren't around.",
+      "poster": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+      "rating": 8.3,
+      "trailer_link": "https://www.youtube.com/watch?v=KYz2wyBy3kc",
+      "download_link": "http://127.0.0.1:8000/media/movies/video.mp4"
+    }
+  }
+
+  
+]

@@ -1,8 +1,11 @@
-
-
-# Register your models here.
 from django.contrib import admin
-from .models import Emenitites, Movie
+from .models import Amenities, Movie
 
-admin.site.register(Emenitites)
-admin.site.register(Movie)
+@admin.register(Movie)
+class MovieAdmin(admin.ModelAdmin):
+    list_display = ('title', 'genre', 'rating')
+    search_fields = ('title', 'genre')
+    list_filter = ('genre',)
+    ordering = ('title',)
+
+admin.site.register(Amenities)
